@@ -201,7 +201,7 @@ body {
 
 .sliders{
     width: 100%;
-    height: 900px;
+    height: 100%;
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -217,6 +217,10 @@ body {
     position: relative;
     flex: 1 0 100%;
     scroll-snap-align: start;
+}
+.active{
+    background-color: #007bff;
+    transform: scale(1.2);
 }
 
 .slide img {
@@ -521,7 +525,7 @@ h5{
 }
 
 .feadback strong{
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     color: var(--color-text-primary);
 }
 
@@ -529,6 +533,7 @@ h5{
     padding-left: 10px;
     margin-block: 20px;
     color: var(--color-text-secondary);
+    font-size: 0.7rem;
 }
 
 a{

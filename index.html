@@ -23,7 +23,7 @@
         <!-- Десктопное меню -->
         <ul class="menu">
           <li><a href="catalog/catalog.html">Каталог</a></li>
-          <li><a href="">Поиск</a></li>
+          <li><a href="#input_search">Поиск</a></li>
           <li><a href="profile/profile.html">Личный кабинет</a></li>
           <li><a href="login/login.html">Войти</a></li>
         </ul>
@@ -37,7 +37,7 @@
         <!-- Мобильное меню -->
         <ul class="mobile-menu">
           <li><a href="catalog/catalog.html">Каталог</a></li>
-          <li><a href="">Поиск</a></li>
+          <li><a href="#input_search">Поиск</a></li>
           <li><a href="profile/profile.html">Личный кабинет</a></li>
           <li><a href="login/login.html">Войти</a></li>
         </ul>
@@ -51,7 +51,7 @@
           <div class="sliders">
 
             <!-- Слайд 1 -->
-                <div class="slide" id="slider1">
+                <div class="slide active" id="slider1">
                     <img src="image//game/cyberpunk.jpg" alt="Warface">
                     <div class="slide-content">
                         <h2 class="game-title">Warface</h2>
@@ -81,7 +81,7 @@
           </div>
 
           <div class="controls">
-            <a href="#slider1"></a>
+            <a href="#slider1" class="active"></a>
             <a href="#slider2"></a>
             <a href="#slider3"></a>
           </div>
@@ -93,7 +93,7 @@
 
     <section>
       
-      <div class="containers">
+      <div class="containers" id="input_search">
         <h2 class="fast-search">Быстрый поиск</h2>
         
         <ul class="filters">
@@ -120,7 +120,7 @@
           </a>
         </ul>
 
-        <input type="text" placeholder="Поиск игры по нозванию, жанру, описанию" class="search-input">
+        <input type="text" placeholder="Поиск игры по нозванию, жанру, описанию" class="search-input" >
 
       </div>
 
@@ -165,7 +165,7 @@
         <h2 class="popular">Популярное</h2>
         <div class="games">
           
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/cyberpunk.jpg" alt="" class="img-card">
               <div class="text">
@@ -180,7 +180,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/warface.jpg" alt="" class="img-card">
               <div class="text">
@@ -196,7 +196,7 @@
           </a>
 
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/pubg.jpg" alt="" class="img-card">
               <div class="text">
@@ -211,7 +211,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/warface.jpg" alt="" class="img-card">
               <div class="text">
@@ -226,7 +226,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/warface.jpg" alt="" class="img-card">
               <div class="text">
@@ -241,7 +241,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/pubg.jpg" alt="" class="img-card">
               <div class="text">
@@ -256,7 +256,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game//cyberpunk.jpg" alt="" class="img-card">
               <div class="text">
@@ -271,7 +271,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/clash.jpg" alt="" class="img-card">
               <div class="text">
@@ -286,7 +286,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/pubg.jpg" alt="" class="img-card">
               <div class="text">
@@ -301,7 +301,7 @@
             </div>
           </a>
 
-          <a href="" class="a-card">
+          <a href="catalog/catalog.html" class="a-card">
             <div class="card">
               <img src="image/game/clash.jpg" alt="" class="img-card">
               <div class="text">
@@ -365,6 +365,9 @@
           </a>
           <a href="profile/profile.html">
             <p>Личный кабинет</p>
+          </a>
+          <a href="#input_search">
+            <p>Поиск</p>
           </a>
         </div>
 

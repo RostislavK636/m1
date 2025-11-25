@@ -520,7 +520,7 @@ h5{
 }
 
 .feadback strong{
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     color: var(--color-text-primary);
 }
 
@@ -528,6 +528,7 @@ h5{
     padding-left: 10px;
     margin-block: 20px;
     color: var(--color-text-secondary);
+    font-size: 0.7rem;
 }
 
 a{
