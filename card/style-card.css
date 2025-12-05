@@ -1,0 +1,41 @@
+.image{
+    padding-top: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+.column{
+    display: flex;
+}
+.section1{
+    margin-left: 30px;
+    width: 40%;
+    margin-block:15px ;
+    border-right: 1px solid rgb(216, 216, 216);
+}
+.section1 p{
+    margin-block: 20px;
+}
+
+
+
+
+
+
+.section2{
+    display: flex;
+    width: 59%;
+}
+
+.otziv{
+    margin: 25px;
+    padding: 20px;
+    background: #414141bb;
+    border-radius: 15px;
+    width: 30%;
+}
+
+.otziv p{
+    margin-block: 15px;
+}

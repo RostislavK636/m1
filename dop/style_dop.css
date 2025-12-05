@@ -1,0 +1,64 @@
+.info{
+    text-align: center;
+    margin-top: 75px;
+    margin-inline: 10%;
+
+}   
+
+
+.foto{
+    margin-top: 25px;
+}
+
+.block img{
+    margin-block: 20px;
+    width: 60%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.otziv{
+    margin: 25px;
+    padding: 20px;
+    background: #414141bb;
+    border-radius: 15px;
+    width: 30%;
+}
+
+.otziv p{
+    margin-block: 15px;
+}
+.info h2{
+    margin-block: 20px;
+}
+
+.otzivi{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+/* partner */
+
+.container-part{
+    margin-inline: 3%;
+}
+
+.part{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.h2-part{ 
+    font-size: 4.5rem;
+    color: var(--color-text-primary);
+}
+
+.partner{
+    margin: 30px;
+}
+
+.img-part {
+    width: 300px;
+}
